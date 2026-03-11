@@ -1,0 +1,34 @@
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# === DJANGO ===
+db.sqlite3
+*.log
+local_settings.py
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === SYSTEM ===
+.DS_Store
+Thumbs.db
+
+# === SENSIBLE ===
+.env
+*.key
+secret_key.py
+
+# === BUILD ===
+staticfiles/
+media/
